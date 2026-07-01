@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+deep-translator
+python-dotenv
+schedule
+ollama
